@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-herb-cleanup"
+description = "ComfyUI custom node: unload all models and free VRAM/RAM in one pass-through node"
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []  # 仅依赖 ComfyUI 内置的 torch 与 comfy
+
+[project.urls]
+Repository = "https://github.com/WwwwwHM/comfyui_herb_cleanup"
+
+[tool.comfy]
+PublisherId = "wwwwwhm"
+DisplayName = "Herb Cleanup (Unload All Models)"
+Icon = ""
